@@ -1,0 +1,7 @@
+print("Bienvenido al menu de operaciones Básicas")
+print("Elige una de las siguientes opciones:")
+print("1. Suma")
+print("2. Resta")
+print("3. Multiplicación")
+print("4. Módulo Aritmético (resto n/m)")
+
