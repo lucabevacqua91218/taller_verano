@@ -10,3 +10,5 @@ else:
     print("la lista desde el elemento insertado es", lista[ubicacion::])
     
 # trabajito con condicionales listo :D
+
+# Martu: Excelente!!
