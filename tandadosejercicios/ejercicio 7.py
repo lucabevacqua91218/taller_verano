@@ -1,4 +1,4 @@
-#Dada una lista, el primer elemento debe pasar al final. Si la lista está vacía o tiene un único elemento, debe quedar igual.
+#ejercicio 7: Dada una lista, el primer elemento debe pasar al final. Si la lista está vacía o tiene un único elemento, debe quedar igual.
 
 lista=[2,3,5,7,11,13,17,19]
 primer_elemento=lista[0]
