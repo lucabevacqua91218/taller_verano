@@ -10,10 +10,12 @@ print(lista)
 
 # Martu: Muy bien!!! TODO: Investigá cómo se puede resolver este ejercicio usando el método .pop() :)
 
-#lista = [4, 8, 3, 2, 7, 5]
+# lista = [4, 8, 3, 2, 7, 5]
 
-#if len(lista) > 1:
-    #primero = lista.pop(0)
- #   lista.append(primero)
+# if len(lista) > 1:
+#     primero = lista.pop(0) 
+#    lista.append(primero) # BUG: Esta línea tiene una indentación incorrecta... (ejecutar esto da error)
 
-#print(lista)
+# print(lista)
+
+# Martu: Excelente la parte lógica, revisar la sintaxis...

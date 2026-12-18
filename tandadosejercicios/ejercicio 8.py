@@ -15,12 +15,14 @@ print("El dígito mayor es:", mayor)
 
 # Martu: Excelente!! TODO: ¿Se te ocurre alguna manera de resolver este ejercicio sin usar bucles?
 
-#numero_entero = 1054
+numero_entero = 105499
 
-#cadena = str(numero_entero)
+cadena = str(numero_entero)
 
-#mayor = max(cadena)
+mayor = max(cadena)
 
-#print("El dígito mayor es:", mayor)
+print("El dígito mayor es:", mayor)
 
 #forma alternativa de resolver si blucles (me complique laexistencia en la otra solucion :D)
+
+# Martu: Excelente!! La primera solución era correcta, pero un poco enroscada, esta segunda es más sencilla... :)

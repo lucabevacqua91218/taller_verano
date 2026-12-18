@@ -14,3 +14,5 @@ print("cantidad de ceros final:",contador)
 #para resolver esto se me ocurrio usar el concepto de modulo aritmetico ya que cualquier numero terminado en cero es divisible por 10 
 #esto significa que al dar un resto cero podemos repetir este proceso de dividir entre diez hasta que el resto sea distinto de cero
 #ademas de ir gradualmente removiendo las ultimas cifras
+
+# Martu: Impecable! Si quisieras, también podrías resolver este ejercicio usando un bucle for que, por lo menos a mí, me resulta más intuitivo!
