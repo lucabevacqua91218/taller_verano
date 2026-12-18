@@ -11,3 +11,7 @@ else:
 #la función count() cuenta cuántas veces aparece un carácter específico en una cadena de caracteres.
 
 #ready la tareita :p 
+
+# Martu: Rehacer. La función "count" me dice la cantidad total de ceros, o sea que, si hay ceros en medio del número también los cuenta. 
+# Lo que queremos es contar solo los ceros al final del número... :) Tenés que recorrer el número de una manera que te asegure que sólo se
+# cuentan los ceros al final del número!
