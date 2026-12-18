@@ -1,13 +1,16 @@
 #Dado un número entero, imprimir la cantidad de ceros que hay al final del número. 
 
-numero=int(input("Ingrese un número entero:"))
-if "0" not in str(numero): #si el número cero directamente no está no hay que contar nada
-    print("El número no contiene dígitos iguales a 0")
+numero = int(input("Ingrese un número entero: "))
+contador=0
+if numero % 10 !=0:
+    print("el número insertado no termina en cero")
 
-else:
-    cantidad = str(numero).count("0") #str(numero) convierte el número entero en una cadena de caracteres
-    print("La cantidad de dígitos cero es de:", cantidad)
+while numero % 10==0:
+    contador +=1
+    numero=numero//10
 
-#la función count() cuenta cuántas veces aparece un carácter específico en una cadena de caracteres.
+print("cantidad de ceros final:",contador)
 
-#ready la tareita :p 
+#para resolver esto se me ocurrio usar el concepto de modulo aritmetico ya que cualquier numero terminado en cero es divisible por 10 
+#esto significa que al dar un resto cero podemos repetir este proceso de dividir entre diez hasta que el resto sea distinto de cero
+#ademas de ir gradualmente removiendo las ultimas cifras
