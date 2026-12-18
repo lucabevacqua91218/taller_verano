@@ -5,4 +5,3 @@ print((lista[::-1]))
 #el "-1" indica que avanza de a uno hacia atras
 
 # Martu: Muy bien! TODO: Investigar si existe alguna función incorporada en Python que permita invertir listas directamente sin necesidad de usar slicing.
-#ahi lo puse en formato de lista :b

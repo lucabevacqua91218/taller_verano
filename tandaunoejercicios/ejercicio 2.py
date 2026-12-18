@@ -4,3 +4,4 @@ if separador != -1:
     print(cadena[0:separador])
 else:
     print(cadena)
+# !=-1 significa que si el separador no se encuentra en la cadena, entonces se imprime la cadena completa.
