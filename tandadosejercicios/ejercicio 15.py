@@ -32,4 +32,4 @@ else: # Se ejecuta cuando destino no existe entre las claves del diccionario.
     print("El destino no pertenece a la zona explorada") # Informamos que esa posición no está registrada.
     print("No es posible desplazarse hasta allí") # El robot no puede avanzar hacia una posición desconocida.
 
-    #feelings: me cotó un toque pensar la logica de este :/
+    #feelings: me costó un toque pensar la logica de este :/
