@@ -15,3 +15,5 @@ for i in range(0, len(cadena), 2): #esto para que se recorra la cadena de dos en
         original += cifrada[(len(cadena)+1)//2 + i//2]#quiere decir que se va a ir agregando los caracteres de las posiciones impares de la cadena cifrada a la cadena 
 
 print("Cadena original:", original)
+
+#C'est fini, absolute cinema
