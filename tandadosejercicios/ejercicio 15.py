@@ -27,6 +27,9 @@ if destino in mapa: # El operador in comprueba si la tupla destino existe entre 
         print("Es posible desplazarse hasta allí") # Si no hay obstáculo, el robot puede avanzar.
     else: # Se ejecuta cuando el valor de la posición es "obstaculo".
         print("No es posible desplazarse: hay un obstáculo") # Informamos que el robot no puede avanzar.
+
 else: # Se ejecuta cuando destino no existe entre las claves del diccionario.
     print("El destino no pertenece a la zona explorada") # Informamos que esa posición no está registrada.
     print("No es posible desplazarse hasta allí") # El robot no puede avanzar hacia una posición desconocida.
+
+    #feelings: me cotó un toque pensar la logica de este :/
