@@ -1,0 +1,17 @@
+#EJERCICIO 12: Dada una cadena, generar una nueva cadena colocando primero los caracteres de las posiciones pares y luego los de las posiciones impares.
+#A partir de la cadena cifrada, reconstruir la cadena original. Debe funcionar tanto para cadenas de longitud par como impar.
+#Ejemplo: "ABCDEFG" → "ACEGBDF" → "ABCDEFG"
+
+cadena = input("Ingrese una cadena: ")
+
+cifrada = cadena[::2] + cadena[1::2] #implica que se toma primero los caracteres de las posiciones pares y luego los de las posiciones impares
+print("Cadena cifrada:", cifrada)
+
+original = ""
+
+for i in range(0, len(cadena), 2): #esto para que se recorra la cadena de dos en dos, ya que se van a ir agregando los caracteres de las posiciones pares e impares
+    original += cifrada[i//2] #significa que se va a ir agregando los caracteres de las posiciones pares de la cadena cifrada a la cadena original
+    if i+1 < len(cadena):
+        original += cifrada[(len(cadena)+1)//2 + i//2]#quiere decir que se va a ir agregando los caracteres de las posiciones impares de la cadena cifrada a la cadena 
+
+print("Cadena original:", original)

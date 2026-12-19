@@ -1,0 +1,32 @@
+#ejercicio 13: Dada una cadena, imprimir True si cumple simultáneamente las siguientes condiciones, o False en caso contrario:
+#- Tiene exactamente nueve caracteres.
+#- Sus primeros tres caracteres son iguales a los últimos tres, pero en orden inverso.
+#- Los tres caracteres centrales son diferentes entre sí.
+#Ejemplo: "ABC123CBA" → True.
+#
+#Ejemplo: "ABC121CBA" → False.
+
+cadena = input("Ingrese una cadena de texto: ")
+
+if len(cadena) == 9:
+
+    caracter_a = cadena[0]
+    caracter_b = cadena[1]
+    caracter_c = cadena[2]
+    caracter_d = cadena[3]
+    caracter_e = cadena[4]
+    caracter_f = cadena[5]
+    caracter_g = cadena[6]
+    caracter_h = cadena[7]
+    caracter_i = cadena[8]
+
+    if caracter_a == caracter_i and caracter_b == caracter_h and caracter_c == caracter_g:
+        if caracter_d != caracter_e and caracter_d != caracter_f and caracter_e != caracter_f:
+            print("True")
+        else:
+            print("False")
+    else:
+        print("False")
+
+else:
+    print("False")
