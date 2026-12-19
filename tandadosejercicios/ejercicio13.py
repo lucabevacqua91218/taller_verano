@@ -8,8 +8,7 @@
 
 cadena = input("Ingrese una cadena de texto: ")
 
-if len(cadena) == 9:
-
+if len(cadena) == 9:#SOLO SI LA LONGITUD ES 9 EMPIEZA A HACER EL RESTO DE LA COMPROBACION
     caracter_a = cadena[0]
     caracter_b = cadena[1]
     caracter_c = cadena[2]
@@ -18,15 +17,13 @@ if len(cadena) == 9:
     caracter_f = cadena[5]
     caracter_g = cadena[6]
     caracter_h = cadena[7]
-    caracter_i = cadena[8]
+    caracter_i = cadena[8]  #Definimos la posicion de cada caracter para poder compararlos entre si
 
     if caracter_a == caracter_i and caracter_b == caracter_h and caracter_c == caracter_g:
         if caracter_d != caracter_e and caracter_d != caracter_f and caracter_e != caracter_f:
             print("True")
-        else:
-            print("False")
+ 
     else:
         print("False")
 
-else:
-    print("False")
+    #Explicação concluída :)
