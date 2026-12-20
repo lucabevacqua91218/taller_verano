@@ -1,6 +1,6 @@
 #ejercicio 9: Dada una palabra, imprimir "Longitud válida" si tiene 6 o más caracteres.
 
-palabra = str(input("Ingrese una palabra:"))
+palabra = input("Ingrese una palabra:")
 
 if " " in palabra:
     print("Colocar un espacio en blanco no es válido")

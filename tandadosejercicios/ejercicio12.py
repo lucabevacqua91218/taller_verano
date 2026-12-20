@@ -1,4 +1,4 @@
-#EJERCICIO 12: Dada una cadena, generar una nueva cadena colocando primero los caracteres de las posiciones pares y luego los de las posiciones impares.
+#EJERCICIO 12: Dada una cadena, generar una nueva cadena colocando primero los caracteres 
 #A partir de la cadena cifrada, reconstruir la cadena original. Debe funcionar tanto para cadenas de longitud par como impar.
 #Ejemplo: "ABCDEFG" → "ACEGBDF" → "ABCDEFG"
 
