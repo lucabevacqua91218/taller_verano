@@ -9,5 +9,5 @@ else:
     print(lista)
 
 #agrego explicación
-
+# Gonzalo: Claramente explicado!
 # Martu: Genial!
