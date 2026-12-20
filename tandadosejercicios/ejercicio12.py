@@ -17,3 +17,5 @@ for i in range(0, len(cadena), 2): #esto para que se recorra la cadena de dos en
 print("Cadena original:", original)
 
 #C'est fini, absolute cinema
+
+# Martu: Muy bien!!

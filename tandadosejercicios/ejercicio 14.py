@@ -6,7 +6,7 @@
 #soccer = ["Ana", "Juan", "Pedro", "Ana"]
 #rescue = ["Pedro", "Lucía", "Ana", "Sofía"]
 #Resultado: 5 en total, 2 en ambas y 3 en una sola.
-OMA=["bachi", "sofi", "more", "juan cruz", "luca"] #definimos los participantes de la competencia OMA
+OMA=["bachi", "more", "juan cruz", "luca"] #definimos los participantes de la competencia OMA
 OAF=["sofi", "mateo", "jose", "luca", "isma"] #definimos los participantes de la competencia OAF
 
 total_participantes = set(OMA + OAF) #usamos set para eliminar los nombres repetidos y obtener el total
@@ -20,3 +20,6 @@ print("Cantidad de personas que participaron en una sola competencia:", len(part
 
 
 #feelings: me parecio re util la funcion set(), tiene aura
+
+# Martu: Muy bien resuelto! Los conjuntos son útiles para este tipo de problemas, tienen varias operaciones ya automatizadas. Aunque en realidad, 
+# no son muy frecuentes en la práctica.

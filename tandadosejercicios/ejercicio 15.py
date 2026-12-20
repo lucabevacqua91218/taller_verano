@@ -33,3 +33,8 @@ else: # Se ejecuta cuando destino no existe entre las claves del diccionario.
     print("No es posible desplazarse hasta allí") # El robot no puede avanzar hacia una posición desconocida.
 
     #feelings: me costó un toque pensar la logica de este :/
+
+# Martu: Muy bien la resolución! Cuando es difícil pensar la lógica de un problema, te recomiendo que, primero, enteindas qué es lo que te pide resolver
+# el problema planteado. Después, pensá en los distintos subproblemas que tenés que resolver para poder llegar a la solución final. Por último,
+# planteá en lenguaje natural el paso a paso de cómo resolver cada subproblema. Una buena manera de hacer este método, y de ir aclarando la mente,
+# es documentar todo este proceso en un cuaderno; esta es la manera en la que yo encaro los problemas complejos :).
