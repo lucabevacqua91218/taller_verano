@@ -46,3 +46,4 @@ if len(cadena) == 9:#SOLO SI LA LONGITUD ES 9 EMPIEZA A HACER EL RESTO DE LA COM
 
 
 #METODO USANDO SLICING Y CONDICIONALES
+#Gonzalo: Perfecta esta segunda versión, me gusta mucho más que la primera. 
