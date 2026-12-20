@@ -14,3 +14,5 @@ else:
           print("La palabra no es válida ya que posee menos de 6 caracteres")
 
 #ahi lo ize komo me zujeria profe :P
+
+# Martu: Excelente!

@@ -27,3 +27,6 @@ if len(cadena) == 9:#SOLO SI LA LONGITUD ES 9 EMPIEZA A HACER EL RESTO DE LA COM
         print("False")
 
     #Explicação concluída :)
+
+# Martu: Bien!! Como TODO, te invito a que trates de usar bucles, slcicing y distintas estructuras que fuimos viendo en clase para poder
+# simplificar el código y, por ejemplo, evitar definir cada caracter de la cadena individualmente... :)
