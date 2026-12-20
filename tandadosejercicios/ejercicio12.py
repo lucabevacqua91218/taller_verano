@@ -7,15 +7,15 @@ cadena = input("Ingrese una cadena: ")
 cifrada = cadena[::2] + cadena[1::2] #implica que se toma primero los caracteres de las posiciones pares y luego los de las posiciones impares
 print("Cadena cifrada:", cifrada)
 
-original = ""
+original = ""# Crea una cadena vacía donde se reconstruirá la cadena original.
 
 for i in range(0, len(cadena), 2): #esto para que se recorra la cadena de dos en dos, ya que se van a ir agregando los caracteres de las posiciones pares e impares
-    original += cifrada[i//2] #significa que se va a ir agregando los caracteres de las posiciones pares de la cadena cifrada a la cadena original
+    original += cifrada[i//2] #Agrega a la cadena original el carácter que corresponde a la posición par de la cadena cifrada. i//2 permite obtener su posición correcta.
     if i+1 < len(cadena):
         original += cifrada[(len(cadena)+1)//2 + i//2]#quiere decir que se va a ir agregando los caracteres de las posiciones impares de la cadena cifrada a la cadena 
 
 print("Cadena original:", original)
 
-#C'est fini, absolute cinema
+#(len(cadena)+1)//2 calcula dónde comienza la parte de los caracteres impares dentro de la cadena cifrada, mientras que i//2 permite avanzar por esa parte.
 
 # Martu: Muy bien!!

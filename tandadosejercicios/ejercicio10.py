@@ -2,12 +2,12 @@
 
 numero = int(input("Ingrese un número entero: "))
 contador=0
-if numero % 10 !=0:
+if numero % 10 !=0: # Comprueba si el resto de dividir el número por 10 es distinto de 0, es decir, si no termina en cero.
     print("el número insertado no termina en cero")
 
 while numero % 10==0:
     contador +=1
-    numero=numero//10
+    numero=numero//10 # Divide el número por 10 eliminando el último dígito (el cero final).
 
 print("cantidad de ceros final:",contador)
 
