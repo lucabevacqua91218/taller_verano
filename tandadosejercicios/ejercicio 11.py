@@ -8,6 +8,6 @@ else:
     lista = lista[N:] + lista[:N] #lista[N:] toma todos los elementos de la lista desde el índice N hasta el final, mientras que lista[:N] toma los primeros N elementos de la lista. Al concatenar estas dos partes, se obtiene una nueva lista con los primeros N elementos desplazados al final.
     print(lista)
 
-#agrego explicación (tuve que comitear dos veces pq escribi mal explicación)
+#agrego explicación
 
 # Martu: Genial!

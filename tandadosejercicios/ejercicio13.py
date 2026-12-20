@@ -30,3 +30,19 @@ if len(cadena) == 9:#SOLO SI LA LONGITUD ES 9 EMPIEZA A HACER EL RESTO DE LA COM
 
 # Martu: Bien!! Como TODO, te invito a que trates de usar bucles, slcicing y distintas estructuras que fuimos viendo en clase para poder
 # simplificar el código y, por ejemplo, evitar definir cada caracter de la cadena individualmente... :)
+
+#cadena = input("Ingrese una cadena de texto: ")
+
+#if len(cadena) == 9:
+#    if cadena[0:3] == cadena[8:5:-1]:
+#        if cadena[3] != cadena[4] and cadena[3] != cadena[5] and cadena[4] != cadena[5]:
+            #print("True")
+#        else:
+ #           print("False")
+  #  else:
+   #     print("False")
+#else:
+ #   print("Fasle")
+
+
+#METODO USANDO SLICING Y CONDICIONALES
