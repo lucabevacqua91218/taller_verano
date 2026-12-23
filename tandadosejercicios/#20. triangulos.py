@@ -1,0 +1,27 @@
+#20. Clasificación de triángulos
+
+#Dados tres números que representan las longitudes de los lados de un triángulo, determinar si:
+#- No forman un triángulo válido.
+#- Forman un triángulo equilátero.
+##- Forman un triángulo escaleno.
+#Recordar que cada lado debe ser menor que la suma de los otros dos y mayor que cero.
+
+print("Bienvenido al menu de tipos de triángulo")
+lado_A=int(input("ingrese el valor del primer lado:"))
+lado_B=int(input("ingrese el valor del segundo lado:"))
+lado_C=int(input("ingrese el valor del tercer lado"))
+triangulo=""
+while triangulo=="":
+    if lado_A<=0 or lado_B<=0 or lado_C<=0 or lado_A+lado_B<=lado_C or lado_A+lado_C<=lado_B or lado_B+lado_C<=lado_A:
+        triangulo="No válido"
+        print("Los valores ingresados no forman un triángulo válido")
+    else:
+        if lado_A==lado_B and lado_A==lado_C and lado_C==lado_B:
+            triangulo="Equilátero"
+            print("El triángulo ABC es equilátero")
+        elif lado_A!=lado_B and lado_A!=lado_C and lado_B!=lado_C:
+            triangulo="Escaleno"
+            print("El triángulo ABC es escaleno")
+        else:
+            triangulo="Isósceles"
+            print("El triángulo ABC es isósceles")
