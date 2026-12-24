@@ -46,3 +46,5 @@ intentos += 1 #va agregando a la variable intentos un numero
 
 print("¡FELICIDADES! Adivinaste el número.")
 print("Cantidad de intentos:", intentos)
+
+# Martu: Excelente!!

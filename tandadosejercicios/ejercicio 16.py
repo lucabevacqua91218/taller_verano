@@ -6,9 +6,11 @@
 #Resultado:
 #{"robot": 5, "sensor": 6, "pala": 4, "motor": 5}
 
-lista=["robot","python","computadora","pala","Sensor","CAETI"]
+lista=["o","python","computadora","pala","Sensor","CAETI"]
 diccionario={}
 
 for elements in lista:
     diccionario[elements]=len(elements)
 print("diccionario:",diccionario)
+
+# Martu: Excelente!

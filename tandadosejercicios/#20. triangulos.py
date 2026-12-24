@@ -25,3 +25,5 @@ while triangulo=="":
         else:
             triangulo="Isósceles"
             print("El triángulo ABC es isósceles")
+
+# Martu: Muy bien!! También, podrías simplificar un poco el ejercicio usando conjuntos :)

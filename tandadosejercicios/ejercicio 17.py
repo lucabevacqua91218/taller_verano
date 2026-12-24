@@ -12,3 +12,5 @@ for i in range(1, len(mediciones)): #se define el rango desde el 1 ya que buscam
     diferencia = mediciones[i]-mediciones[i-1] #i es el valor impar,y restando uno tenemos el valor anterior
     nueva.append(diferencia) #agregamos a nueva usando append
 print(nueva)
+
+# Martu: Muy bien!!

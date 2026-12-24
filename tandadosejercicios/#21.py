@@ -46,3 +46,5 @@ for _ in range(20):  # Repetimos todo el proceso 20 veces.
     print(f"Frontal: {sensor_frontal} cm, Izquierdo: {sensor_izquierdo} cm, Derecho: {sensor_derecho} cm -> {accion}")
       # f"..." permite insertar variables dentro de un texto; {sensor_frontal}, {sensor_izquierdo} y {sensor_derecho} muestran las distancias de cada sensor
       # {accion} muestra la decisión que tomó el robot.
+
+# Martu: Impecable!!
