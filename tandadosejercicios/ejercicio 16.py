@@ -10,7 +10,7 @@ lista=["o","python","computadora","pala","Sensor","CAETI"]
 diccionario={}
 
 for elements in lista:
-    diccionario[elements]=len(elements)
+    diccionario[elements]=len(elements) # define cada elemento como su longitud  y agerga al dicccionario
 print("diccionario:",diccionario)
 
 # Martu: Excelente!

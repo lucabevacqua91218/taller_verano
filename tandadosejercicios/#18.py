@@ -9,21 +9,9 @@
 #Cuando el usuario acierta, debe felicitarlo e imprimir la cantidad de #intentos realizados.
 
 import random
-
-numero = random.randint(1, 100)
-intentos = 0
-
-N = input("Ingresá un número entero: ")
-
-while not N.isdigit(): #el metodo isdigit comprueba si todos los caracteres son dígitos.
-    print("El valor ingresado no es un entero. Intente nuevamente.")
-    N = input("Ingresá un número entero: ")
-
-N = int(N)
-
-#input() siempre devuelve un dato de tipo string (texto), aunque ingreses un número.
-#int(N) CONVIERTE EL CONTENIDO A TEXTO ENTERO
-
+numero=random.randint(1,100)
+N=int(input("Ingrese un valor para N:"))
+intentos=0
 while N != numero:
 
     intentos += 1
@@ -40,7 +28,7 @@ while N != numero:
         print("El valor ingresado no es un entero.")
         N = input("Ingresá un número entero: ") 
 
-    N = int(N)
+    N = int(N) #convierte el valor en un entero
 
 intentos += 1 #va agregando a la variable intentos un numero
 
