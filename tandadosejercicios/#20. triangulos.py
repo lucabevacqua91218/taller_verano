@@ -27,3 +27,32 @@ while triangulo=="":
             print("El triángulo ABC es isósceles")
 
 # Martu: Muy bien!! También, podrías simplificar un poco el ejercicio usando conjuntos :)
+
+
+lado_A = int(input("Ingrese un valor para el primer lado: "))
+lado_B = int(input("Ingrese un valor para el segundo lado: "))
+lado_C = int(input("Ingrese un valor para el tercer lado: "))
+
+triangulo = ""
+
+while triangulo == "":
+    if lado_A <= 0 or lado_B <= 0 or lado_C <= 0 or lado_A + lado_B <= lado_C or lado_A + lado_C <= lado_B or lado_B + lado_C <= lado_A:
+        triangulo = "No válido"
+        print("Los valores ingresados no forman un triángulo válido")
+
+    else:
+        lados = set([lado_A, lado_B, lado_C])
+
+        if len(lados) == 1:
+            triangulo = "Equilátero"
+
+        elif len(lados) == 2:
+            triangulo = "Isósceles"
+
+        else:
+            triangulo = "Escaleno"
+
+        print("El triángulo es", triangulo)
+
+
+        #agrego mi solución con conjuntos usando el set
