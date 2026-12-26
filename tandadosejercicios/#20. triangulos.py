@@ -41,15 +41,15 @@ while triangulo == "":
         print("Los valores ingresados no forman un triángulo válido")
 
     else:
-        lados = set([lado_A, lado_B, lado_C])
+        lados = set([lado_A, lado_B, lado_C]) # Creamos un conjunto (set) con los tres lados del triángulo, eliminando automáticamente los valores repetidos.
 
-        if len(lados) == 1:
+        if len(lados) == 1: #Si el conjunto tiene 1 elemento, significa que los tres lados son iguales.
             triangulo = "Equilátero"
 
-        elif len(lados) == 2:
+        elif len(lados) == 2:#si contiene dos elementos significa que hay uno distinto
             triangulo = "Isósceles"
 
-        else:
+        else: #con un else hacemos que por descarte el otro sea escaleno
             triangulo = "Escaleno"
 
         print("El triángulo es", triangulo)

@@ -13,4 +13,6 @@ for elements in lista:
     diccionario[elements]=len(elements) # define cada elemento como su longitud  y agerga al dicccionario
 print("diccionario:",diccionario)
 
+#diccionario[elements] accede a la clave (posición)elements del diccionario
+#luego define su valor como len(elements), osea la cantidad de caracteres
 # Martu: Excelente!
