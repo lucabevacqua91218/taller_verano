@@ -56,3 +56,5 @@ while triangulo == "":
 
 
         #agrego mi solución con conjuntos usando el set
+
+# Martu: Excelente!! Si quisieras, también podrías simplificar un poco el if del triángulo válido... :)
