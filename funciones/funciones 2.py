@@ -7,7 +7,7 @@ def cadena_count(cadena):
     for caracteres in range(len(cadena)):
        if cadena[caracteres]==".":
             cantidad=cantidad+1
-            continue
+            continue # NOTE (Martu): No hace falta poner el continue
        else:
             break
     print("la cantidad de caracteres al principio que coinciden con un punto es de:", cantidad)
@@ -15,6 +15,8 @@ def cadena_count(cadena):
 cadena_count(cadena)
 
 #esta solucion se me ocurrio pero voy a pensar otra pq al profe gonza no le gusta el break
+
+# Martu: Muy bien!!! Igualmente, yo no estoy encontra de los break :)
 
 def cadena_count(cadena):
     contador=0
@@ -27,3 +29,5 @@ cadena=input("ingrese una cadena de texto:")
 print(cadena_count(cadena))
 
 #se me ocurrio despues q es mas facil con un while
+
+# Martu: Perfecto!! Con el while se simplifica bastante el código, pero las dos soluciones son válidas.

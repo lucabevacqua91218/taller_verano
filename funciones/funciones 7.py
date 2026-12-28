@@ -37,3 +37,5 @@ if M > len(productos_super):  # len() obtiene la cantidad de elementos de la lis
 else:
     precios_ordenados = ordenar_precios_mercancia(productos_super)  # Llama a la función y guarda el resultado.
     print(precios_ordenados)  # Muestra los productos más caros.
+
+# Martu: ambas soluciones están excelentes! Me gusta más la segunda solución, ya que evita modificar el valor pasado por referencia.

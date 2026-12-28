@@ -15,3 +15,5 @@ print(cadenaencaracteres("El profe gonza es el mejo"))
 #el print de abajo es efectivo ya que toma cadena de caracteres e imprime 
 # sus cambios posteriores en la función 
 
+# Martu: Excelente!! Te recomiendo que para clarificar un poco el código, escribas el nombre de la función separando cada palabra con "_". 
+# También, podrías eliminar la primer llamada a la función, y solo dejar la del print!

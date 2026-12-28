@@ -12,3 +12,5 @@ def palabras_alberres(frase):
     print(nueva)
 
 palabras_alberres(cadena)
+
+# Martu: Perfecto! Te recomiendo que en lugar de hacer un print dentro de la función, devuelvas la nueva cadena con return.

@@ -9,3 +9,5 @@ def digitos_cadena(cadena):
     print("la cantidad de digitos en la cadena es de:",contador)
 
 digitos_cadena(cadena)
+
+# Martu: Muy bien!!! Idem del comentario del ejercicio anterior :).

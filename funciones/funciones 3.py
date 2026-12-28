@@ -17,8 +17,11 @@ def numero_proximo(numero):
        # Compara esas claves entre sí.
        # Devuelve la clave menor usando min().
        
-numero_proximo(N)
+numero_proximo(N) # TODO (Martu): Eliminar esta llamada.
 print(conjunto)
 print(numero_proximo(N))
 
 #estaba aburrido  m puse a hacer un conjunto de numeros random jeje
+
+# Martu: Está muy bien!! Aunque te recomiendo que no uses variables globales... Es preferible que pases el conjunto como parámetro a 
+# la función...

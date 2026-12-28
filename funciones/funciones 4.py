@@ -9,3 +9,6 @@ def gramatica(cadena):
         print("Nota: Una oración debe empezar con mayúscula y terminar con un punto")
 
 gramatica(frase)
+
+# Martu: Rehacer. El ejercicio pide que se devuelva la cadena en formato correcto, no solo verificarla. Es útil saber que 
+# las funciones siempre tienen que devolver algo!! :)

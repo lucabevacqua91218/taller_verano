@@ -3,7 +3,7 @@
 C1=input("Ingrese una cadena de texto:")
 C2=input("Ingrese la porcion de cadena para buscar en la segunda posición:")
 
-def cadenas_detexto(C1,C2):
+def cadenas_detexto(C1,C2): # NOTE (Martu): Podrías renombrar la función a algo más descriptivo, como "segunda_ocurrencia".
    posicion=C1.find(C2)
    if posicion == -1:
     return None
@@ -15,3 +15,6 @@ def cadenas_detexto(C1,C2):
     return (segunda_posicion)
    
 print(cadenas_detexto(C1,C2))
+
+# Martu: Impecable!! Eso sí, te recomiendo que no declares C1/2 como constantes (o sea, con mayúsculas), ya que son variables que 
+# provienen del input...
