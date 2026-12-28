@@ -1,0 +1,14 @@
+#Dado una cadena, devolver la cadena con cada palabra invertida. La cadena tiene sólo caracteres alfanuméricos y espacios. "Esto es ejemplo"->"otsE se olpmeje"
+
+cadena=input("Ingrese una cadena de texto para que las palabras sean invertidas:")
+
+def palabras_alberres(frase):
+    palabras = frase.split()
+
+    for word in range(len(palabras)):
+        palabras[word] = palabras[word][::-1]
+
+    nueva = " ".join(palabras)
+    print(nueva)
+
+palabras_alberres(cadena)
