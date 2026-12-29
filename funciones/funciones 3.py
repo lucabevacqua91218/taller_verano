@@ -28,3 +28,4 @@ print(numero_proximo(N, conjunto))
 # la función...
 
 # Martu: Excelente!
+# Gonzalo: impecable!

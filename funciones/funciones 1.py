@@ -9,7 +9,7 @@ def cadena_en_caracteres(cadena):
     return lista
     print(lista) #logramos que el programa devuelva la lista tanto asi como abajo
 
-print(cadena_en_caracteres("El profe gonza es el mejor"))
+print(cadena_en_caracteres("El profe gonza es el mejor")) #Gonzalo: :)!!!
 
 #el print de abajo es efectivo ya que toma cadena de caracteres e imprime 
 # sus cambios posteriores en la función 
@@ -18,3 +18,4 @@ print(cadena_en_caracteres("El profe gonza es el mejor"))
 # También, podrías eliminar la primer llamada a la función, y solo dejar la del print!
 
 # Martu: Bien!
+#Gonzalo: perfecto!
