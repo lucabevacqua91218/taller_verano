@@ -26,3 +26,5 @@ print(numero_proximo(N, conjunto))
 
 # Martu: Está muy bien!! Aunque te recomiendo que no uses variables globales... Es preferible que pases el conjunto como parámetro a 
 # la función...
+
+# Martu: Excelente!

@@ -16,3 +16,5 @@ print(cadena_en_caracteres("El profe gonza es el mejor"))
 
 # Martu: Excelente!! Te recomiendo que para clarificar un poco el código, escribas el nombre de la función separando cada palabra con "_". 
 # También, podrías eliminar la primer llamada a la función, y solo dejar la del print!
+
+# Martu: Bien!

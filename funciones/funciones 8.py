@@ -17,3 +17,5 @@ def segunda_aparicion(c1,c2):
 print(segunda_aparicion(c1,c2))
 
 #corregido el tema de las mayusculas
+
+# Martu: Muy bien! Recordá la indentación en el else :)

@@ -33,3 +33,6 @@ print(gramatica(frase))
 
 #ahora si lo corregi y de paso puse un split para que tome como separador el caracter "."
 #esto en caso de que haya otro punto para que lo que siga sea una mayuscula tmb
+
+# Martu: Bien! Aunque, en caso de que la cadena sea, por ejemplo, 'hola....', la oración que devuelve la función no es
+# gramaticalmente correcta... :) Solo te faltaría manejar ese caso!
