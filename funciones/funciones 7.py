@@ -45,4 +45,3 @@ else:
     print(precios_ordenados)  # Muestra los productos más caros.
 
 # Martu: ambas soluciones están excelentes! Me gusta más la segunda solución, ya que evita modificar el valor pasado por referencia.
-# Gonzalo: si tenés dos soluciones, ahora que los códigos se van a poner más largos, tal vez conviene tener funciones 7 y 7bis, para que no se mezclen los códigos y sea más fácil de leer. Pero ambas soluciones están muy bien!
