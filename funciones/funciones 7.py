@@ -22,6 +22,12 @@ def precio(prod): #usamos esta función auxiliar que creamos para que sort() sep
 precios_despensa(productos_super)
 
 #aca use sort pero m di cuenta despues q sorted me facilitaba la existencia
+
+
+
+
+
+
 M = int(input("Ingrese la cantidad de productos más caros:"))  # Convierte el dato ingresado a un número entero.
 
 def obtener_precio(producto):  # Define una función que recibe un diccionario de producto.
