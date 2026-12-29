@@ -33,3 +33,4 @@ print(gramatica(frase))
 
 #ahora si lo corregi y de paso puse un split para que tome como separador el caracter "."
 #esto en caso de que haya otro punto para que lo que siga sea una mayuscula tmb
+# Gonzalo: magnífico!

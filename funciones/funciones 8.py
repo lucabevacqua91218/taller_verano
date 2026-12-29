@@ -17,3 +17,4 @@ def segunda_aparicion(c1,c2):
 print(segunda_aparicion(c1,c2))
 
 #corregido el tema de las mayusculas
+#Gonzalo: perfecto! Ahora sí, muy bien!
