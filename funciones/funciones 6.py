@@ -6,8 +6,8 @@ def digitos_cadena(cadena):
     for elements in cadena:
        if elements.isdigit():
             contador=contador+1
-    print("la cantidad de digitos en la cadena es de:",contador)
+    return(contador)
 
-digitos_cadena(cadena)
-
+con_digitos=digitos_cadena(cadena)
+print(con_digitos)
 # Martu: Muy bien!!! Idem del comentario del ejercicio anterior :).

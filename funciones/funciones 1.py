@@ -1,6 +1,6 @@
 #Dada una cadena, devolver una lista dividiendo la cadena en subcadenas de dos caracteres. Si tiene un nro impar de caracteres, completar el último par con guión bajo. "Un ejemplar"->["Un", " e", "je", "mp","la", "r_"]
 
-def cadenaencaracteres(cadena):
+def cadena_en_caracteres(cadena):
     lista=[]
     for i in range (0,len(cadena),2):
         lista.append(cadena[i:i+2])
@@ -9,8 +9,7 @@ def cadenaencaracteres(cadena):
     return lista
     print(lista) #logramos que el programa devuelva la lista tanto asi como abajo
 
-cadenaencaracteres("El profe gonza es el mejo")
-print(cadenaencaracteres("El profe gonza es el mejo"))
+print(cadena_en_caracteres("El profe gonza es el mejor"))
 
 #el print de abajo es efectivo ya que toma cadena de caracteres e imprime 
 # sus cambios posteriores en la función 

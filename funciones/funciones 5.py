@@ -7,10 +7,9 @@ def palabras_alberres(frase):
 
     for word in range(len(palabras)):
         palabras[word] = palabras[word][::-1]
-
     nueva = " ".join(palabras)
-    print(nueva)
+    return nueva
 
-palabras_alberres(cadena)
-
+resultado=palabras_alberres(cadena)
+print(resultado)
 # Martu: Perfecto! Te recomiendo que en lugar de hacer un print dentro de la función, devuelvas la nueva cadena con return.
