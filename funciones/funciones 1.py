@@ -9,10 +9,11 @@ def cadena_en_caracteres(cadena):
     return lista
     print(lista) #logramos que el programa devuelva la lista tanto asi como abajo
 
-print(cadena_en_caracteres("El profe gonza es el mejor"))
+print(cadena_en_caracteres("El profe gonza es el mejor")) #Gonzalo: :)!!!
 
 #el print de abajo es efectivo ya que toma cadena de caracteres e imprime 
 # sus cambios posteriores en la función 
 
 # Martu: Excelente!! Te recomiendo que para clarificar un poco el código, escribas el nombre de la función separando cada palabra con "_". 
 # También, podrías eliminar la primer llamada a la función, y solo dejar la del print!
+#Gonzalo: perfecto!
