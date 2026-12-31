@@ -40,7 +40,7 @@ class Robot_Lucha:
             print("El robot fue vencedor:")
             return False
 
-r1 = Robot_Lucha(8,True)  # Crea el primer robot con fuerza 8.
+r1 = Robot_Lucha(6,True)  # Crea el primer robot con fuerza 8.
 r2 = Robot_Lucha(8,True)  # Crea el segundo robot con fuerza 6.
 
 print(r1.fuerza)  # Muestra la fuerza del primer robot: 8.
@@ -51,4 +51,4 @@ print(r1.luchar(r2))  # El primer robot gana y devuelve True.
 print(r1.fuerza)  # Muestra la fuerza restante del primer robot: 2.
 print(r2.vivo)  # Muestra False porque el segundo robot perdió.
 
-# Martu: Excelente! Como TODO bonus, en caso de empate podrías definir que ambos robots pierden (mueren).
+# Martu: Excelente! Lo único que te quedaría por corregir es cambiar el estado de vivo del robot que pierde en la función luchar! :)
