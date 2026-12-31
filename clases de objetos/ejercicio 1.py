@@ -23,5 +23,5 @@ perro3 = Perro("negro", "jarvis", "rottweiler")
 perro4 = Perro("blanco con manchas", "toto", "dalmata")
 
 perro3.felizCumple()
-
+perro3.felizCumple()
 perro3.imprimir()
