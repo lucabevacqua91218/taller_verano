@@ -1,4 +1,6 @@
-#Crear la clase Perro, con los atributos color, nombre, edad, raza. Crear el constructor que recibe color, nombre y raza. La edad por defecto es 0. Crear un método que imprima todos los atributos. Crear un método de instancia felizCumple, que aumenta la edad en 1.
+#Crear la clase Perro, con los atributos color, nombre, edad, raza. Crear el constructor que recibe color, nombre y raza. 
+# La edad por defecto es 0. Crear un método que imprima todos los atributos. Crear un método de instancia felizCumple, 
+# que aumenta la edad en 1.
 
 class Perro:
     def __init__(self, col, nom, raz):
@@ -25,3 +27,5 @@ perro4 = Perro("blanco con manchas", "toto", "dalmata")
 perro3.felizCumple()
 perro3.felizCumple()
 perro3.imprimir()
+
+# Martu: Excelente!
