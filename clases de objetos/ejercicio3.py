@@ -28,5 +28,4 @@ radio2.calcular_circunferencia()
 radio3.calcular_area()
 radio3.calcular_circunferencia()
 
-# Martu: Está muy bien!! Tené cuidado con la sintaxis y revisá los comentarios. Como sonejo final, podrías reondear 
 # el resultado de las operaciones para que se vea más prolijo.
