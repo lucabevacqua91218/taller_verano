@@ -30,6 +30,8 @@ perro2 = Perro("blanco", "oto", "husky")
 perro3 = Perro("negro", "jarvis", "rottweiler")
 perro4 = Perro("blanco con manchas", "toto", "dalmata")
 
-perro1.alimentarse(1)
-perro1.alimentarse(1)
+perro1.alimentarse(20)
+# perro1.alimentarse(1)
 print(perro1.hambre)
+
+# Martu: Muy bien!
