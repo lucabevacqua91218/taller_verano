@@ -34,11 +34,11 @@ class Robot_Lucha:
         if self.fuerza > otroRobot.fuerza:
             self.fuerza = self.fuerza - otroRobot.fuerza
             otroRobot.vivo = False
-            print("El robot fue vencedor:")
+            print("El robot fue vencedor:") #Gonzalo: no imprimir cosas dentro de los métodos. Devolver valores (como el True en este caso)
             return True
         else:
             self.vivo = False
-            print("El otro robot fue vencedor:")
+            print("El otro robot fue vencedor:") #Gonzalo: Idem comentario anterior. BUG ¿Cómo queda la fuerza del otro robot?
             return False
 
 
@@ -56,3 +56,4 @@ print(r2.vivo)
 
 
 #ejercciios corregidos profe martu :p
+# Gonzalo: TODO ver los comentarios y corregir. 

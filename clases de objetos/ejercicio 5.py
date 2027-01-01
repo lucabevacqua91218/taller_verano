@@ -101,6 +101,7 @@ class Perro:
                 if vacuna not in self.vacunasRecibidas:
                     faltantes.append(vacuna)
          return faltantes
+    
     def mostrar(self):
          print(self.nombre,":", self.raza,"de color", self.color)
          print("Etapa:", self.etapa())
@@ -120,3 +121,5 @@ Perro1.mostrar()
 #bonus:
 # Si vacunasRecibidas fuera un atributo de clase, todos los perros compartirían la misma lista de vacunas.
 # Por eso debe ser de instancia, para que cada perro tenga sus propias vacunas.
+
+# Gonzalo: excelente!!!

@@ -5,7 +5,7 @@ import math
 class circulo: # NOTE (Martu): Las clases SIEMPRE deben empezar con mayúscula! :)
     def __init__(self,radio):
         self.radio=radio
-        print(radio)
+        print(radio) # NO IMPRIMIR COSAS DENTRO DE LOS METODOS! DEVOLVER VALORES E IMPRIMIRLOS DESDE AFUERA.
 
     def calcular_area(self):
         area=math.pi* self.radio**2
@@ -29,3 +29,4 @@ radio3.calcular_area()
 radio3.calcular_circunferencia()
 
 # el resultado de las operaciones para que se vea más prolijo.
+# Gonzalo: TODO modificar el código para que los métodos devuelvan los valores y no hagan print. Luego hacer print desde afuera, desde el programa principal en este caso. 

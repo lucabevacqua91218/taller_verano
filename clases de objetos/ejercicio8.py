@@ -108,3 +108,5 @@ r4 = RobotLucha("Magneto", "fuego", 6)
 robots = [r1, r2, r3, r4]
 campeon = torneo(robots)
 print("El campeón es:", campeon.nombre if campeon else "Ninguno")
+
+# Gonzalo: brillante!!!

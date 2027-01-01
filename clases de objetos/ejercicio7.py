@@ -159,3 +159,5 @@ puntos = [(20, 20), (15, 10), (2, 2), (30, 30)]
 
 # Buscar el primer punto peligroso
 print("Primer punto peligroso:", caminoSeguro(puntos, zonas))
+
+# Gonzalo: Perfecto!!!!

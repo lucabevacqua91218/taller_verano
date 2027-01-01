@@ -145,7 +145,7 @@ def repartirComida(perros, porciones):
         if perroMayorHambre == None:
             break
 
-        porciones -= perroMayorHambre.alimentar(1)
+        porciones -= perroMayorHambre.alimentar(1) #Gonzalo: mmmm, hay algún problema acá.
 
     return porciones
 
@@ -157,6 +157,9 @@ Perro2 = Perro("blanco", "Martinez Quarta", "de container")
 # Probar jugar
 print("¿Pudieron jugar?", Perro1.jugar(Perro2))
 
+Perro1.mostrar()
+Perro2.mostrar()
+
 # Repartir comida
 sobrante = repartirComida([Perro1, Perro2], 5)
 print("Porciones sobrantes:", sobrante)
@@ -166,3 +169,7 @@ Perro1.dormir()
 
 # Mostrar fichas actualizadas
 Perro2.mostrar()
+
+#Gonzalo: los nombres de las instancias, por convención, comienzan en minúsculas. Las clases, en mayúsculas. TODO Corregir.
+# Gonzalo: fijate en lo que te agregué. Los hacés jugar, mostramos luego la ficha y no están llenos. Y sin embargo, cuando
+# repartimos comida, sobra todo lo que mandaste.... BUG
