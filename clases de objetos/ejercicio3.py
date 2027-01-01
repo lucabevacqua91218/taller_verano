@@ -8,14 +8,12 @@ class circulo: # NOTE (Martu): Las clases SIEMPRE deben empezar con mayúscula! 
         print(radio)
 
     def calcular_area(self):
-        radio=self.radio # NOTE (Martu): Esto es innecesario, podrías usar directamente self.radio en la fórmula.
-        area=math.pi* radio**2
-        print("La superficie para el radio",radio,"es:",area)
+        area=math.pi* self.radio**2
+        print("La superficie para el radio",self.radio,"es:",round(area,2))
 
     def calcular_circunferencia(self):
-        radio=self.radio # NOTE (Martu): Esto es innecesario, podrías usar directamente self.radio en la fórmula.
-        circunferencia=2*math.pi*radio
-        print("El perimetro para el radio",radio,"es:",circunferencia)
+        circunferencia=2*math.pi*self.radio
+        print("El perimetro para el radio",self.radio,"es:",round(circunferencia,2))
 
 radio1=circulo(5)
 radio2=circulo(3)
