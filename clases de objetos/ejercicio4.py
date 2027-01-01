@@ -19,36 +19,40 @@
 
 
 
+
 class Robot_Lucha:
-    def __init__ (self,fuerza,vivo): # NOTE (Martu): El parámetro vivo no es necesario, siempre empieza en True.
-        self.fuerza=fuerza
-        self.vivo=True
-    def agregar_fuerza(self,valor):
-        self.fuerza=self.fuerza+valor
-        if self.fuerza>10:
-            self.fuerza=10
-    def luchar(self,otroRobot):
-        if self.fuerza>otroRobot.fuerza:
-            self.fuerza=self.fuerza-otroRobot.fuerza
-            otroRobot.vivo=False
+    def __init__(self, fuerza):
+        self.fuerza = fuerza
+        self.vivo = True
+
+    def agregar_fuerza(self, valor):
+        self.fuerza = self.fuerza + valor
+        if self.fuerza > 10:
+            self.fuerza = 10
+
+    def luchar(self, otroRobot):
+        if self.fuerza > otroRobot.fuerza:
+            self.fuerza = self.fuerza - otroRobot.fuerza
+            otroRobot.vivo = False
             print("El robot fue vencedor:")
             return True
         else:
-            otroRobot.fuerza=otroRobot.fuerza-self.fuerza # Martu: No hace falta, el enunciado solo pide disminuir 
-                                                            # la fuerza del robot que inicia la lucha (no hace falta que borres la línea).
-            otroRobot.vivo=True
-            print("El robot fue vencedor:")
+            self.vivo = False
+            print("El otro robot fue vencedor:")
             return False
 
-r1 = Robot_Lucha(6,True)  # Crea el primer robot con fuerza 8.
-r2 = Robot_Lucha(8,True)  # Crea el segundo robot con fuerza 6.
 
-print(r1.fuerza)  # Muestra la fuerza del primer robot: 8.
-print(r2.fuerza)  # Muestra la fuerza del segundo robot: 6.
+r1 = Robot_Lucha(6)
+r2 = Robot_Lucha(8)
 
-print(r1.luchar(r2))  # El primer robot gana y devuelve True.
+print(r1.fuerza)
+print(r2.fuerza)
 
-print(r1.fuerza)  # Muestra la fuerza restante del primer robot: 2.
-print(r2.vivo)  # Muestra False porque el segundo robot perdió.
+print(r1.luchar(r2))
 
-# Martu: Excelente! Lo único que te quedaría por corregir es cambiar el estado de vivo del robot que pierde en la función luchar! :)
+print(r1.fuerza)
+print(r2.vivo)
+
+
+
+#ejercciios corregidos profe martu :p
